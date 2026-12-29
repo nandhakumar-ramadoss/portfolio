@@ -743,8 +743,8 @@ export class App {
           stargazers_count: number;
           fork: boolean;
         }>;
-        const curated = repos
-          .filter((repo) => !repo.fork)
+        const curated = [...repos]
+          .sort((a, b) => Number(a.fork) - Number(b.fork))
           .slice(0, 3)
           .map((repo) => ({
             name: repo.name,
