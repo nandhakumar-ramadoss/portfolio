@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" role="img">
+  <title>Parking management concept artwork</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#081b3d"/>
+      <stop offset="1" stop-color="#1459b9"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#263d5e"/>
+      <stop offset="1" stop-color="#101c31"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#c5e7ff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#7ebcff" stop-opacity=".08"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="720" height="405" fill="url(#bg)"/>
+  <circle cx="142" cy="80" r="80" fill="#2a85ff" opacity=".25" filter="url(#glow)"/>
+  <path d="M0 245 340 164l380 78v163H0z" fill="url(#road)"/>
+  <path d="m0 276 358-74m-225 203 89-198m89 198 47-176m98 176 7-155m97 155-33-134m102 134-76-116" fill="none" stroke="#90bdf6" stroke-opacity=".23" stroke-width="3"/>
+  <path d="m64 305 105-22m70-15 80-18m80-19 66-15m66 14 67 15" fill="none" stroke="#ffd76a" stroke-linecap="round" stroke-width="5" stroke-dasharray="14 14"/>
+  <path d="M70 115h215v9H70zM104 124v65m149-65v65M313 90h208v8H313zM345 98v51m143-51v51" fill="none" stroke="#b3d8ff" stroke-opacity=".28" stroke-width="5"/>
+  <g transform="translate(95 245)">
+    <ellipse cx="92" cy="66" rx="112" ry="18" fill="#050d1c" opacity=".48"/>
+    <path d="m18 44 24-37q7-11 20-11h62q16 0 26 13l25 35 17 9v35H1V54z" fill="#48a3ff"/>
+    <path d="m51 0-23 37h127L130 0q-5-7-15-7H63q-7 0-12 7" fill="#b9e5ff" opacity=".8"/>
+    <path d="M31 40h147" stroke="#d9efff" stroke-opacity=".7" stroke-width="4"/>
+    <circle cx="43" cy="83" r="16" fill="#071325"/><circle cx="43" cy="83" r="7" fill="#8bb9e7"/>
+    <circle cx="157" cy="83" r="16" fill="#071325"/><circle cx="157" cy="83" r="7" fill="#8bb9e7"/>
+    <rect x="4" y="52" width="12" height="7" rx="3" fill="#b7e5ff"/>
+    <rect x="181" y="52" width="12" height="7" rx="3" fill="#ffce74"/>
+  </g>
+  <g transform="translate(495 52)">
+    <rect width="184" height="230" rx="18" fill="url(#glass)" stroke="#d3eaff" stroke-opacity=".38"/>
+    <text x="20" y="31" fill="#eaf5ff" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">PARKING OVERVIEW</text>
+    <text x="20" y="76" fill="#fff" font-family="Arial,sans-serif" font-size="34" font-weight="700">128</text>
+    <text x="21" y="96" fill="#b6d5f4" font-family="Arial,sans-serif" font-size="11">available spaces</text>
+    <rect x="20" y="114" width="144" height="1" fill="#d3eaff" opacity=".25"/>
+    <g font-family="Arial,sans-serif" font-size="10" font-weight="700">
+      <rect x="20" y="132" width="40" height="37" rx="8" fill="#8df2c0" opacity=".92"/>
+      <text x="34" y="156" fill="#08233c">A1</text>
+      <rect x="72" y="132" width="40" height="37" rx="8" fill="#8df2c0" opacity=".46"/>
+      <text x="86" y="156" fill="#eaf5ff">A2</text>
+      <rect x="124" y="132" width="40" height="37" rx="8" fill="#ffcf71" opacity=".82"/>
+      <text x="138" y="156" fill="#332613">A3</text>
+      <rect x="20" y="183" width="144" height="27" rx="7" fill="#1267d4"/>
+      <text x="53" y="201" fill="#fff" font-size="10">MANAGE SLOTS</text>
+    </g>
+  </g>
+  <g transform="translate(360 87)">
+    <path d="M0 0a25 25 0 0 1 50 0c0 20-25 46-25 46S0 20 0 0" fill="#ffc94e"/>
+    <circle cx="25" cy="-1" r="10" fill="#173c72"/>
+    <text x="21.5" y="3" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700">P</text>
+  </g>
+</svg>

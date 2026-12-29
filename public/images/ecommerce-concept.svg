@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" role="img">
+  <title>Responsive e-commerce storefront concept artwork</title>
+  <defs>
+    <linearGradient id="backdrop" x2="1" y2="1">
+      <stop stop-color="#21172f"/>
+      <stop offset="1" stop-color="#493056"/>
+    </linearGradient>
+    <linearGradient id="hero" x2="1" y2="1">
+      <stop stop-color="#f8d7ad"/>
+      <stop offset="1" stop-color="#f0a98e"/>
+    </linearGradient>
+    <linearGradient id="lavender" x2="1" y2="1">
+      <stop stop-color="#d8c5fa"/>
+      <stop offset="1" stop-color="#a892df"/>
+    </linearGradient>
+    <linearGradient id="mint" x2="1" y2="1">
+      <stop stop-color="#b7e5cd"/>
+      <stop offset="1" stop-color="#66bca4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#100b19" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="720" height="405" fill="url(#backdrop)"/>
+  <circle cx="640" cy="50" r="120" fill="#e88ca9" opacity=".19"/>
+  <circle cx="56" cy="374" r="150" fill="#8d77d4" opacity=".16"/>
+  <g filter="url(#shadow)" transform="translate(30 29)">
+    <rect width="660" height="347" rx="20" fill="#fffaf4"/>
+    <path d="M0 20Q0 0 20 0h620q20 0 20 20v27H0z" fill="#272033"/>
+    <circle cx="22" cy="23" r="5" fill="#f28c87"/>
+    <circle cx="39" cy="23" r="5" fill="#f1c76e"/>
+    <circle cx="56" cy="23" r="5" fill="#89d9b8"/>
+    <rect x="235" y="13" width="190" height="19" rx="9" fill="#393147"/>
+    <text x="284" y="26" fill="#c6bdcf" font-family="Arial,sans-serif" font-size="8">your-store.example</text>
+  </g>
+  <g transform="translate(49 91)">
+    <path d="M0 0h620" stroke="#e9e1da"/>
+    <text x="10" y="25" fill="#30263a" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">STUDIO</text>
+    <text x="169" y="24" fill="#817889" font-family="Arial,sans-serif" font-size="9">New in</text>
+    <text x="225" y="24" fill="#817889" font-family="Arial,sans-serif" font-size="9">Shop</text>
+    <text x="273" y="24" fill="#817889" font-family="Arial,sans-serif" font-size="9">Our story</text>
+    <rect x="499" y="8" width="78" height="25" rx="12" fill="#f3eee8"/>
+    <circle cx="514" cy="20" r="5" fill="none" stroke="#675b70" stroke-width="1.5"/>
+    <path d="m518 24 4 4" stroke="#675b70" stroke-width="1.5"/>
+    <text x="532" y="23" fill="#675b70" font-family="Arial,sans-serif" font-size="8">Search</text>
+    <circle cx="604" cy="20" r="13" fill="#e8dff2"/>
+    <path d="M598 17h12l-1.5 9h-9zM600 17a4 4 0 0 1 8 0" fill="none" stroke="#493859" stroke-width="1.3"/>
+    <circle cx="613" cy="11" r="4" fill="#ec9278"/>
+  </g>
+  <g transform="translate(60 137)">
+    <rect width="366" height="207" rx="14" fill="url(#hero)"/>
+    <circle cx="306" cy="58" r="67" fill="#ffefc2" opacity=".65"/>
+    <path d="M263 124q46-83 92 0v45h-92z" fill="#557d70"/>
+    <path d="M280 94q30-42 60 0" fill="none" stroke="#fff4dd" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="310" cy="64" r="28" fill="#d78a73"/>
+    <path d="M289 64q21-29 42 0v7h-42z" fill="#493b47"/>
+    <text x="24" y="41" fill="#886856" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">CURATED FOR YOU</text>
+    <text x="24" y="78" fill="#33283a" font-family="Arial,sans-serif" font-size="27" font-weight="700">Find your</text>
+    <text x="24" y="108" fill="#33283a" font-family="Arial,sans-serif" font-size="27" font-weight="700">next favorite.</text>
+    <text x="25" y="130" fill="#725c59" font-family="Arial,sans-serif" font-size="9">Thoughtful goods, made for everyday life.</text>
+    <rect x="24" y="151" width="107" height="34" rx="17" fill="#493859"/>
+    <text x="42" y="172" fill="#fffaf4" font-family="Arial,sans-serif" font-size="9" font-weight="700">EXPLORE SHOP</text>
+  </g>
+  <g transform="translate(444 134)">
+    <rect width="203" height="228" rx="16" fill="#fff" stroke="#ece6df" filter="url(#shadow)"/>
+    <text x="16" y="24" fill="#352a3e" font-family="Arial,sans-serif" font-size="11" font-weight="700">YOUR BAG</text>
+    <rect x="16" y="38" width="171" height="1" fill="#eee8e2"/>
+    <rect x="16" y="52" width="58" height="61" rx="9" fill="url(#lavender)"/>
+    <path d="M30 78h30l-4 23H34zM35 78a10 10 0 0 1 20 0" fill="none" stroke="#4d3a66" stroke-width="2.5"/>
+    <text x="84" y="72" fill="#3b3042" font-family="Arial,sans-serif" font-size="9" font-weight="700">Everyday tote</text>
+    <text x="84" y="89" fill="#8a7f8e" font-family="Arial,sans-serif" font-size="8">Color: lilac · Qty: 1</text>
+    <text x="84" y="106" fill="#3b3042" font-family="Arial,sans-serif" font-size="9" font-weight="700">$38.00</text>
+    <rect x="16" y="124" width="171" height="1" fill="#eee8e2"/>
+    <text x="16" y="148" fill="#8a7f8e" font-family="Arial,sans-serif" font-size="9">Subtotal</text>
+    <text x="145" y="148" fill="#3b3042" font-family="Arial,sans-serif" font-size="9" font-weight="700">$38.00</text>
+    <rect x="16" y="164" width="171" height="38" rx="10" fill="#493859"/>
+    <text x="63" y="188" fill="#fff" font-family="Arial,sans-serif" font-size="9" font-weight="700">CONTINUE TO CHECKOUT</text>
+    <circle cx="177" cy="24" r="11" fill="url(#mint)"/>
+    <path d="M172 24h10m-5-5v10" stroke="#214b45" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(405 315)">
+    <rect width="58" height="42" rx="10" fill="#b7e5cd"/>
+    <path d="M17 20h22l-3 15H20zM21 20a7 7 0 0 1 14 0" fill="none" stroke="#31594e" stroke-width="2"/>
+    <circle cx="23" cy="37" r="2" fill="#31594e"/><circle cx="34" cy="37" r="2" fill="#31594e"/>
+  </g>
+  <path d="m645 67 6 12 13 2-10 9 2 13-11-7-11 7 2-13-10-9 13-2z" fill="#f3c96e"/>
+</svg>
